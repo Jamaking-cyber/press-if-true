@@ -14,3 +14,16 @@ export_credentials.cfg
 .mono/
 data_*/
 mono_crash.*.json
+
+# Temporary files
+*.tmp
+
+# Exported Windows builds
+*.exe
+*.pck
+
+# Exported web build archive
+Press If True - Web Build.zip
+
+# Exported web build folder
+Press If True - Web Build/
