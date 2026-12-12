@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cq5kdh7xlt56a"]
+
+[ext_resource type="Script" uid="uid://c6rj74qn3w3c5" path="res://game_over.gd" id="1_y26ei"]
+[ext_resource type="PackedScene" uid="uid://qbtoctoppluk" path="res://MainMenu.tscn" id="2_yxx3c"]
+
+[node name="GameOver" type="Control" unique_id=1974247527]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_y26ei")
+main_menu_path = "uid://qbtoctoppluk"
+main_menu_scene = ExtResource("2_yxx3c")
+
+[node name="Background" type="ColorRect" parent="." unique_id=944823595]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=133815183]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=640937585]
+layout_mode = 2
+
+[node name="GameOverSubtitle" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1146757794]
+layout_mode = 2
+
+[node name="GameOverTitle" type="Label" parent="CenterContainer/VBoxContainer" unique_id=2125735777]
+layout_mode = 2
+
+[node name="PunishmentText" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1397137654]
+layout_mode = 2
+
+[node name="MainMenuButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1823603601]
+layout_mode = 2

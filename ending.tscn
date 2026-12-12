@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://6wdpmfeitxsy"]
+
+[ext_resource type="Script" uid="uid://b6d5eiao2efcn" path="res://ending.gd" id="1_fsb5k"]
+
+[node name="Ending" type="Control" unique_id=643218380]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_fsb5k")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1582196560]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=26066708]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="EndingText" type="Label" parent="CenterContainer" unique_id=500759350]
+layout_mode = 2
+
+[node name="Subtitle" type="Label" parent="CenterContainer" unique_id=1275008747]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "You answered everything correctly..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Subtitle2" type="Label" parent="CenterContainer" unique_id=864671654]
+layout_mode = 2

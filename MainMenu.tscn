@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://qbtoctoppluk"]
+
+[ext_resource type="Script" uid="uid://bvc5ndq5twx7d" path="res://main_menu.gd" id="1_i26rj"]
+[ext_resource type="PackedScene" uid="uid://ds8tj20ul5ycn" path="res://introduction.tscn" id="2_h7a2f"]
+[ext_resource type="AudioStream" uid="uid://baniv5hbubgxl" path="res://Audio/button-click.mp3" id="3_h7a2f"]
+
+[node name="MainMenu" type="Control" unique_id=253317589]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i26rj")
+game_scene = ExtResource("2_h7a2f")
+
+[node name="Background" type="ColorRect" parent="." unique_id=404370804]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0627451, 0.06666667, 0.08627451, 1)
+
+[node name="MenuContainer" type="CenterContainer" parent="." unique_id=538115744]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MenuItems" type="VBoxContainer" parent="MenuContainer" unique_id=1085321782]
+layout_mode = 2
+
+[node name="GameTitle" type="Label" parent="MenuContainer/MenuItems" unique_id=1810607891]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "Press if True"
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="MenuContainer/MenuItems" unique_id=1778393073]
+custom_minimum_size = Vector2(240, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "PLAY"
+
+[node name="ClickSound" type="AudioStreamPlayer" parent="." unique_id=1561868258]
+stream = ExtResource("3_h7a2f")
+
+[connection signal="pressed" from="MenuContainer/MenuItems/PlayButton" to="." method="_on_play_button_pressed"]
